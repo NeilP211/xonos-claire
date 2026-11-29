@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-11-29T01:49:26.578Z",
+  "updated_at": "2026-11-29T11:25:34.778Z",
   "plays": [
-    {
-      "played_at": "2026-08-22T21:44:55.835Z",
-      "name": "i don't belong here",
-      "artists": [
-        "graur"
-      ],
-      "album": "i don't belong here",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fe00475c93396d6d22295d47",
-      "uri": "spotify:track:5DIFHhywdyNq93gHqaduVp",
-      "duration_ms": 122584
-    },
     {
       "played_at": "2026-08-22T21:48:13.727Z",
       "name": "The Unknowing",
@@ -22224,6 +22213,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2730aac8ca880151fda470e91af",
       "uri": "spotify:track:7aQjPecQdIuNd1sz3KCDhD",
       "duration_ms": 193953
+    },
+    {
+      "played_at": "2026-11-29T09:04:50.729Z",
+      "name": "Champagne Coast",
+      "artists": [
+        "Blood Orange"
+      ],
+      "album": "Coastal Grooves",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a790082aa893b1f841d7d545",
+      "uri": "spotify:track:2KufM8PiQY4i52XhRL96Fd",
+      "duration_ms": 292373
     }
   ]
 }
