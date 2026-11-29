@@ -1,94 +1,6 @@
 {
-  "updated_at": "2026-11-28T19:28:55.953Z",
+  "updated_at": "2026-11-29T01:49:26.578Z",
   "plays": [
-    {
-      "played_at": "2026-08-22T17:26:38.997Z",
-      "name": "crawl",
-      "artists": [
-        "cloudyfield"
-      ],
-      "album": "crawl",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d117fb1f18402fe241d5531a",
-      "uri": "spotify:track:1vz5nsrQThI3GLd0gN3pWB",
-      "duration_ms": 200526
-    },
-    {
-      "played_at": "2026-08-22T17:30:31.951Z",
-      "name": "anywhere is heaven with you",
-      "artists": [
-        "s.e. lane"
-      ],
-      "album": "anywhere is heaven with you",
-      "image": "https://i.scdn.co/image/ab67616d0000b273873fe63adfabf2dc99c832c9",
-      "uri": "spotify:track:0oBRmBJ1IzoiX1N3LxPcRG",
-      "duration_ms": 232500
-    },
-    {
-      "played_at": "2026-08-22T17:33:16.603Z",
-      "name": "Cigarette",
-      "artists": [
-        "bbdalena"
-      ],
-      "album": "Cigarette",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b1a749ca3c025c7d790da637",
-      "uri": "spotify:track:6UcR4UjIivRt0Ml675vKdM",
-      "duration_ms": 164203
-    },
-    {
-      "played_at": "2026-08-22T17:36:02.656Z",
-      "name": "Into Dark",
-      "artists": [
-        "Annie Baltic"
-      ],
-      "album": "Into Dark",
-      "image": "https://i.scdn.co/image/ab67616d0000b27341cae60a2826d376da00fdeb",
-      "uri": "spotify:track:4IvuZUCcI6sq37pbHzf3FQ",
-      "duration_ms": 165597
-    },
-    {
-      "played_at": "2026-08-22T17:38:50.833Z",
-      "name": "i dream about you*",
-      "artists": [
-        "vampireisthatyou"
-      ],
-      "album": "NOSFERATU: VOL.2",
-      "image": "https://i.scdn.co/image/ab67616d0000b27339e9e6682b033840e0bad4e2",
-      "uri": "spotify:track:6r1tpXf6XAUXuegmgSVP8s",
-      "duration_ms": 142615
-    },
-    {
-      "played_at": "2026-08-22T19:23:01.361Z",
-      "name": "till death do us part",
-      "artists": [
-        "Misery"
-      ],
-      "album": "till death do us part",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f022942d96a153915cc090e",
-      "uri": "spotify:track:19p4hyb5gm7kRHq8hnZGAc",
-      "duration_ms": 226509
-    },
-    {
-      "played_at": "2026-08-22T20:47:46.893Z",
-      "name": "till death do us part",
-      "artists": [
-        "Misery"
-      ],
-      "album": "till death do us part",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f022942d96a153915cc090e",
-      "uri": "spotify:track:19p4hyb5gm7kRHq8hnZGAc",
-      "duration_ms": 226509
-    },
-    {
-      "played_at": "2026-08-22T20:51:37.077Z",
-      "name": "Your face",
-      "artists": [
-        "Wisp"
-      ],
-      "album": "Pandora",
-      "image": "https://i.scdn.co/image/ab67616d0000b27393b67dcb944df8174fd8356a",
-      "uri": "spotify:track:2VtXANhW6YpAzsMDQCFkAv",
-      "duration_ms": 229728
-    },
     {
       "played_at": "2026-08-22T21:44:55.835Z",
       "name": "i don't belong here",
@@ -22222,6 +22134,96 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
       "uri": "spotify:track:0W0s27FypnkXjJTJKUAnx0",
       "duration_ms": 291546
+    },
+    {
+      "played_at": "2026-11-28T20:47:01.941Z",
+      "name": "Radio Friendly Unit Shifter",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "In Utero",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
+      "uri": "spotify:track:0W0s27FypnkXjJTJKUAnx0",
+      "duration_ms": 291546
+    },
+    {
+      "played_at": "2026-11-28T20:48:37.287Z",
+      "name": "Tourette's",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "In Utero",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
+      "uri": "spotify:track:6ZXGdStfF4q5jnyK76uG4a",
+      "duration_ms": 95386
+    },
+    {
+      "played_at": "2026-11-28T20:52:30.452Z",
+      "name": "All Apologies",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "In Utero",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c4f52ef8782f0e8ede4c1aaf",
+      "uri": "spotify:track:1Ic9pKxGSJGM0LKeqf6lGe",
+      "duration_ms": 233173
+    },
+    {
+      "played_at": "2026-11-28T20:57:07.531Z",
+      "name": "Dai the Flu",
+      "artists": [
+        "Deftones"
+      ],
+      "album": "Around the Fur",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730b1129853982ea17845d4eb6",
+      "uri": "spotify:track:2cN7qiHMJflO91pkG9HoO1",
+      "duration_ms": 276573
+    },
+    {
+      "played_at": "2026-11-28T20:59:50.131Z",
+      "name": "School",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "Bleach",
+      "image": "https://i.scdn.co/image/ab67616d0000b27397507fd22fb690cb9085a864",
+      "uri": "spotify:track:0EY1Z9UmZnYZyM7zHs6C0j",
+      "duration_ms": 162115
+    },
+    {
+      "played_at": "2026-11-29T00:48:03.149Z",
+      "name": "Go Away",
+      "artists": [
+        "Weezer",
+        "Best Coast"
+      ],
+      "album": "Everything Will Be Alright In The End",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e7d13eb0e3c1032e4f8dfc93",
+      "uri": "spotify:track:1O9D7P7Z1wMJXW19zTXrXi",
+      "duration_ms": 193733
+    },
+    {
+      "played_at": "2026-11-29T00:55:09.146Z",
+      "name": "Black Sheep - Brie Larson Vocal Version",
+      "artists": [
+        "Metric",
+        "Brie Larson"
+      ],
+      "album": "Black Sheep (Brie Larson Vocal Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e87ff33b18fb6fe39f9a7530",
+      "uri": "spotify:track:60TThBDrPpek5k520l0W0L",
+      "duration_ms": 294065
+    },
+    {
+      "played_at": "2026-11-29T01:01:53.355Z",
+      "name": "Lovefool",
+      "artists": [
+        "The Cardigans"
+      ],
+      "album": "First Band On The Moon (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730aac8ca880151fda470e91af",
+      "uri": "spotify:track:7aQjPecQdIuNd1sz3KCDhD",
+      "duration_ms": 193953
     }
   ]
 }
