@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:52:08.601Z",
+  "updated_at": "2026-12-01T05:26:02.699Z",
   "plays": [
-    {
-      "played_at": "2026-08-22T21:56:31.144Z",
-      "name": "Left Aside",
-      "artists": [
-        "Lllyric?"
-      ],
-      "album": "Left Aside",
-      "image": "https://i.scdn.co/image/ab67616d0000b27368c408aea1fab1a375627156",
-      "uri": "spotify:track:6705zRtqTtOB1GRlsxaSUy",
-      "duration_ms": 143011
-    },
     {
       "played_at": "2026-08-22T22:00:40.520Z",
       "name": "feeL",
@@ -22224,6 +22213,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2735c53799f473fa3e1a48c00ed",
       "uri": "spotify:track:2jSJm3Gv6GLxduWLenmjKS",
       "duration_ms": 255373
+    },
+    {
+      "played_at": "2026-11-30T17:20:24.889Z",
+      "name": "West Coast",
+      "artists": [
+        "Lana Del Rey"
+      ],
+      "album": "Ultraviolence (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+      "uri": "spotify:track:5Y6nVaayzitvsD5F7nr3DV",
+      "duration_ms": 256760
     }
   ]
 }
