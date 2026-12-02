@@ -1,83 +1,6 @@
 {
-  "updated_at": "2026-12-01T05:26:02.699Z",
+  "updated_at": "2026-12-02T01:01:47.675Z",
   "plays": [
-    {
-      "played_at": "2026-08-22T22:00:40.520Z",
-      "name": "feeL",
-      "artists": [
-        "dye"
-      ],
-      "album": "feeL",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730ffc48a859d851b3580411c7",
-      "uri": "spotify:track:5DyWv22uBarGeTDh8Hji0a",
-      "duration_ms": 248860
-    },
-    {
-      "played_at": "2026-08-22T22:03:40.738Z",
-      "name": "i think i'm going blind",
-      "artists": [
-        "Computer Kill"
-      ],
-      "album": "i think i'm going blind",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733195a620ccf9a5ce77062465",
-      "uri": "spotify:track:7EDTx1bCXoF0HFII9ci8WL",
-      "duration_ms": 179700
-    },
-    {
-      "played_at": "2026-08-22T22:06:02.983Z",
-      "name": "maybe i'd be better off alone",
-      "artists": [
-        "gothcandy"
-      ],
-      "album": "maybe i'd be better off alone",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735633f554b94da6dc4150411e",
-      "uri": "spotify:track:3ZRd4YfV0ZGji3lMPi484K",
-      "duration_ms": 141696
-    },
-    {
-      "played_at": "2026-08-22T22:08:41.587Z",
-      "name": "Yearn For Me",
-      "artists": [
-        "Misery Mile"
-      ],
-      "album": "Yearn For Me",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731354806eb59c182b2ce51095",
-      "uri": "spotify:track:2bClFgqpwuCIMD9kYnmzso",
-      "duration_ms": 157974
-    },
-    {
-      "played_at": "2026-08-22T22:25:07.125Z",
-      "name": "I'd stay forever",
-      "artists": [
-        "whither"
-      ],
-      "album": "I'd stay forever",
-      "image": "https://i.scdn.co/image/ab67616d0000b273ffa0eb97a0ec7eb9cd419922",
-      "uri": "spotify:track:2ClFwxCrSbg472DuKbCpej",
-      "duration_ms": 271058
-    },
-    {
-      "played_at": "2026-08-22T22:25:17.442Z",
-      "name": "pretend",
-      "artists": [
-        "Max Fry"
-      ],
-      "album": "pretend",
-      "image": "https://i.scdn.co/image/ab67616d0000b27348817ce49ad8dca00243cd40",
-      "uri": "spotify:track:0UvIYpOquC3i83TZhFiAwb",
-      "duration_ms": 163533
-    },
-    {
-      "played_at": "2026-08-22T22:28:04.297Z",
-      "name": "Why'd You Only Call Me When You're High?",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "album": "AM",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
-      "uri": "spotify:track:086myS9r57YsLbJpU0TgK9",
-      "duration_ms": 161123
-    },
     {
       "played_at": "2026-08-22T22:33:46.274Z",
       "name": "Do I Wanna Know?",
@@ -22224,6 +22147,85 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
       "uri": "spotify:track:5Y6nVaayzitvsD5F7nr3DV",
       "duration_ms": 256760
+    },
+    {
+      "played_at": "2026-12-01T22:44:17.739Z",
+      "name": "The Perfect Girl",
+      "artists": [
+        "Mareux"
+      ],
+      "album": "The Perfect Girl",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733d54a30e59638f60f56dd4e6",
+      "uri": "spotify:track:5RBOcBpJXaNnHCGViJmYhh",
+      "duration_ms": 194423
+    },
+    {
+      "played_at": "2026-12-02T00:18:30.626Z",
+      "name": "Covet",
+      "artists": [
+        "Basement"
+      ],
+      "album": "Colourmeinkindness",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb5759dc6a1d9eb96dadde10",
+      "uri": "spotify:track:1AMADyXgIWayh5vXLZo2qF",
+      "duration_ms": 227340
+    },
+    {
+      "played_at": "2026-12-02T00:22:03.828Z",
+      "name": "Duvet",
+      "artists": [
+        "bôa"
+      ],
+      "album": "Twilight",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736173e498401502583046f42c",
+      "uri": "spotify:track:42qNWdLKCI41S4uzfamhFM",
+      "duration_ms": 203600
+    },
+    {
+      "played_at": "2026-12-02T00:26:50.251Z",
+      "name": "kisses",
+      "artists": [
+        "Slowdive"
+      ],
+      "album": "everything is alive",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733b6a88b20e8c4dbbc013b25a",
+      "uri": "spotify:track:7LuPjGUfJqxuW14W4gMrU2",
+      "duration_ms": 237434
+    },
+    {
+      "played_at": "2026-12-02T00:30:34.550Z",
+      "name": "All I Did Was Dream of You (feat. The Marías)",
+      "artists": [
+        "beabadoobee",
+        "The Marías"
+      ],
+      "album": "All I Did Was Dream of You (feat. The Marías)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e0cd9495603ed7f6b4867494",
+      "uri": "spotify:track:0qWoOHqTirzo59FQ9eoECH",
+      "duration_ms": 223788
+    },
+    {
+      "played_at": "2026-12-02T00:35:13.216Z",
+      "name": "Let The Light In (feat. Father John Misty)",
+      "artists": [
+        "Lana Del Rey",
+        "Father John Misty"
+      ],
+      "album": "Did you know that there's a tunnel under Ocean Blvd",
+      "image": "https://i.scdn.co/image/ab67616d0000b27359ae8cf65d498afdd5585634",
+      "uri": "spotify:track:4qG7hWhljsqqENL5PaLA2z",
+      "duration_ms": 278126
+    },
+    {
+      "played_at": "2026-12-02T00:42:35.535Z",
+      "name": "Youngest Daughter",
+      "artists": [
+        "Superheaven"
+      ],
+      "album": "Jar",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738f147e0af424cd7c6f91e9f2",
+      "uri": "spotify:track:3tYxhPqkioZEV5el3DJxLQ",
+      "duration_ms": 249514
     }
   ]
 }

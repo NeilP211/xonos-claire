@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:26:02.535Z",
+  "generated_at": "2026-12-02T01:01:47.595Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -174,6 +174,18 @@
         },
         {
           "rank": 15,
+          "name": "The Perfect Girl",
+          "artists": [
+            "Mareux"
+          ],
+          "album": "The Perfect Girl",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733d54a30e59638f60f56dd4e6",
+          "uri": "spotify:track:5RBOcBpJXaNnHCGViJmYhh",
+          "url": "https://open.spotify.com/track/5RBOcBpJXaNnHCGViJmYhh",
+          "duration_ms": 194423
+        },
+        {
+          "rank": 16,
           "name": "hold me in your arms",
           "artists": [
             "Blood Nose"
@@ -185,7 +197,7 @@
           "duration_ms": 80097
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Radio Friendly Unit Shifter",
           "artists": [
             "Nirvana"
@@ -197,7 +209,7 @@
           "duration_ms": 291546
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -209,7 +221,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Velvet Ring - 2023 Remaster",
           "artists": [
             "Big Thief"
@@ -221,7 +233,7 @@
           "duration_ms": 155938
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Fade Into You",
           "artists": [
             "Mazzy Star"
@@ -233,7 +245,7 @@
           "duration_ms": 295600
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Xerces",
           "artists": [
             "Deftones"
@@ -245,7 +257,7 @@
           "duration_ms": 221866
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Entombed",
           "artists": [
             "Deftones"
@@ -257,7 +269,7 @@
           "duration_ms": 299240
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Medicine Bottle",
           "artists": [
             "Red House Painters"
@@ -269,7 +281,7 @@
           "duration_ms": 589440
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Two-Way Mirror",
           "artists": [
             "Loathe"
@@ -281,7 +293,7 @@
           "duration_ms": 300186
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Here With Me",
           "artists": [
             "d4vd"
@@ -293,7 +305,7 @@
           "duration_ms": 242484
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "stupid song",
           "artists": [
             "Olivia Rodrigo"
@@ -303,18 +315,6 @@
           "uri": "spotify:track:49j6SvuvWfbEKZKzsHCdLJ",
           "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
           "duration_ms": 209680
-        },
-        {
-          "rank": 26,
-          "name": "the way things go",
-          "artists": [
-            "beabadoobee"
-          ],
-          "album": "the way things go",
-          "image": "https://i.scdn.co/image/ab67616d0000b2739c835164f2d56dae7ee8a402",
-          "uri": "spotify:track:5sA3i6SGkILMiZW6Fhx4wv",
-          "url": "https://open.spotify.com/track/5sA3i6SGkILMiZW6Fhx4wv",
-          "duration_ms": 187800
         },
         {
           "rank": 27,
@@ -330,18 +330,6 @@
         },
         {
           "rank": 28,
-          "name": "Youngest Daughter",
-          "artists": [
-            "Superheaven"
-          ],
-          "album": "Jar",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738f147e0af424cd7c6f91e9f2",
-          "uri": "spotify:track:3tYxhPqkioZEV5el3DJxLQ",
-          "url": "https://open.spotify.com/track/3tYxhPqkioZEV5el3DJxLQ",
-          "duration_ms": 249514
-        },
-        {
-          "rank": 29,
           "name": "In Motion",
           "artists": [
             "beabadoobee"
@@ -353,7 +341,7 @@
           "duration_ms": 187992
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Leathers",
           "artists": [
             "Deftones"
@@ -363,6 +351,18 @@
           "uri": "spotify:track:0RLhtEt50QUwKXNwKI4dSJ",
           "url": "https://open.spotify.com/track/0RLhtEt50QUwKXNwKI4dSJ",
           "duration_ms": 248893
+        },
+        {
+          "rank": 30,
+          "name": "Digital Bath",
+          "artists": [
+            "Deftones"
+          ],
+          "album": "White Pony",
+          "image": "https://i.scdn.co/image/ab67616d0000b273540e6696d3eb7788bb402b6e",
+          "uri": "spotify:track:0c6X0YoQ2pFzetGRX6QoHy",
+          "url": "https://open.spotify.com/track/0c6X0YoQ2pFzetGRX6QoHy",
+          "duration_ms": 255440
         },
         {
           "rank": 31,
@@ -523,6 +523,42 @@
         },
         {
           "rank": 44,
+          "name": "the way things go",
+          "artists": [
+            "beabadoobee"
+          ],
+          "album": "the way things go",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739c835164f2d56dae7ee8a402",
+          "uri": "spotify:track:5sA3i6SGkILMiZW6Fhx4wv",
+          "url": "https://open.spotify.com/track/5sA3i6SGkILMiZW6Fhx4wv",
+          "duration_ms": 187800
+        },
+        {
+          "rank": 45,
+          "name": "Youngest Daughter",
+          "artists": [
+            "Superheaven"
+          ],
+          "album": "Jar",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738f147e0af424cd7c6f91e9f2",
+          "uri": "spotify:track:3tYxhPqkioZEV5el3DJxLQ",
+          "url": "https://open.spotify.com/track/3tYxhPqkioZEV5el3DJxLQ",
+          "duration_ms": 249514
+        },
+        {
+          "rank": 46,
+          "name": "I Love You",
+          "artists": [
+            "Fontaines D.C."
+          ],
+          "album": "Skinty Fia",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b23737878e75582c2e255029",
+          "uri": "spotify:track:5XhMgAWzou6EjDmQtoyoZE",
+          "url": "https://open.spotify.com/track/5XhMgAWzou6EjDmQtoyoZE",
+          "duration_ms": 305800
+        },
+        {
+          "rank": 47,
           "name": "Duvet",
           "artists": [
             "bôa"
@@ -534,7 +570,7 @@
           "duration_ms": 203600
         },
         {
-          "rank": 45,
+          "rank": 48,
           "name": "No Surprises",
           "artists": [
             "Radiohead"
@@ -546,7 +582,7 @@
           "duration_ms": 229120
         },
         {
-          "rank": 46,
+          "rank": 49,
           "name": "bacardi",
           "artists": [
             "phreshboyswag"
@@ -558,7 +594,7 @@
           "duration_ms": 112198
         },
         {
-          "rank": 47,
+          "rank": 50,
           "name": "Swan Song",
           "artists": [
             "Lana Del Rey"
@@ -568,42 +604,6 @@
           "uri": "spotify:track:1DYRRZ5rSlc1PopnB7azLZ",
           "url": "https://open.spotify.com/track/1DYRRZ5rSlc1PopnB7azLZ",
           "duration_ms": 323475
-        },
-        {
-          "rank": 48,
-          "name": "Safe In Your Skin",
-          "artists": [
-            "Title Fight"
-          ],
-          "album": "Shed",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734cf48c2dd382e6d7ca37cf30",
-          "uri": "spotify:track:1FpSnm4bMaZD0KFH3f4Fso",
-          "url": "https://open.spotify.com/track/1FpSnm4bMaZD0KFH3f4Fso",
-          "duration_ms": 154800
-        },
-        {
-          "rank": 49,
-          "name": "Dance For Me Wallis",
-          "artists": [
-            "Abel Korzeniowski"
-          ],
-          "album": "W.E. - Music From The Motion Picture",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b96aa371fa634f635ab2a2d4",
-          "uri": "spotify:track:1vWtTis3VRkkUp8qST4jY5",
-          "url": "https://open.spotify.com/track/1vWtTis3VRkkUp8qST4jY5",
-          "duration_ms": 188346
-        },
-        {
-          "rank": 50,
-          "name": "Salvatore",
-          "artists": [
-            "Lana Del Rey"
-          ],
-          "album": "Honeymoon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a3b3f48ca81acacb3ad4ec8a",
-          "uri": "spotify:track:21qg0IBZf8R12qHd9A3AA4",
-          "url": "https://open.spotify.com/track/21qg0IBZf8R12qHd9A3AA4",
-          "duration_ms": 281093
         }
       ],
       "artists": [
@@ -625,19 +625,19 @@
         },
         {
           "rank": 3,
-          "name": "Nirvana",
-          "image": "https://i.scdn.co/image/84282c28d851a700132356381fcfbadc67ff498b",
-          "genres": [],
-          "uri": "spotify:artist:6olE6TJLqED3rqDCT0FyPh",
-          "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
-        },
-        {
-          "rank": 4,
           "name": "beabadoobee",
           "image": "https://i.scdn.co/image/ab6761610000e5eb8724b689605796e605b6b439",
           "genres": [],
           "uri": "spotify:artist:35l9BRT7MXmM8bv2WDQiyB",
           "url": "https://open.spotify.com/artist/35l9BRT7MXmM8bv2WDQiyB"
+        },
+        {
+          "rank": 4,
+          "name": "Nirvana",
+          "image": "https://i.scdn.co/image/84282c28d851a700132356381fcfbadc67ff498b",
+          "genres": [],
+          "uri": "spotify:artist:6olE6TJLqED3rqDCT0FyPh",
+          "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
         },
         {
           "rank": 5,
@@ -729,14 +729,6 @@
         },
         {
           "rank": 16,
-          "name": "bôa",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebd699423e4d35ff7a7fb66b7d",
-          "genres": [],
-          "uri": "spotify:artist:5jTtGLk1mGFMY5lQOvJYUj",
-          "url": "https://open.spotify.com/artist/5jTtGLk1mGFMY5lQOvJYUj"
-        },
-        {
-          "rank": 17,
           "name": "Title Fight",
           "image": "https://i.scdn.co/image/ab6761610000e5ebddf610c5554917515472fc89",
           "genres": [],
@@ -744,7 +736,7 @@
           "url": "https://open.spotify.com/artist/2CnhqfjUG0qzsru0SMuhrk"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Mitski",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaf731fe1a006c29152075c89",
           "genres": [],
@@ -752,7 +744,7 @@
           "url": "https://open.spotify.com/artist/2uYWxilOVlUdk4oV9DvwqK"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Eyedress",
           "image": "https://i.scdn.co/image/ab6761610000e5ebb1693f731eacb1e3f294a120",
           "genres": [],
@@ -760,15 +752,15 @@
           "url": "https://open.spotify.com/artist/3XxNRirzbjfLdDli06zMaB"
         },
         {
-          "rank": 20,
-          "name": "NewDad",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebcae479ff7a07b3c1de9d0ce4",
+          "rank": 19,
+          "name": "bôa",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebd699423e4d35ff7a7fb66b7d",
           "genres": [],
-          "uri": "spotify:artist:1yz8XixOiIJJ9IxjbnfYV6",
-          "url": "https://open.spotify.com/artist/1yz8XixOiIJJ9IxjbnfYV6"
+          "uri": "spotify:artist:5jTtGLk1mGFMY5lQOvJYUj",
+          "url": "https://open.spotify.com/artist/5jTtGLk1mGFMY5lQOvJYUj"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Loathe",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc4e8bc66dcecb7e07a32871b",
           "genres": [],
@@ -776,7 +768,7 @@
           "url": "https://open.spotify.com/artist/4G9wSdX0klmoHfjm9i6DLd"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Suki Waterhouse",
           "image": "https://i.scdn.co/image/ab6761610000e5eb1696da72cfcb968be92b84d4",
           "genres": [],
@@ -784,20 +776,12 @@
           "url": "https://open.spotify.com/artist/5GGJosGMs08YEmKTZJe1fL"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Midrift",
           "image": "https://i.scdn.co/image/ab6761610000e5eb734a06826aa0fdea94a7f7e7",
           "genres": [],
           "uri": "spotify:artist:6ROfszneZDogjnbgqkxA7E",
           "url": "https://open.spotify.com/artist/6ROfszneZDogjnbgqkxA7E"
-        },
-        {
-          "rank": 24,
-          "name": "Clarion",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4c9c81ea4a021a1776e71de4",
-          "genres": [],
-          "uri": "spotify:artist:7KJSk2ytUFik1LGqFGHOLW",
-          "url": "https://open.spotify.com/artist/7KJSk2ytUFik1LGqFGHOLW"
         }
       ]
     },
