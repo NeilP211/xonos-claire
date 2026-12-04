@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:15:00.028Z",
+  "generated_at": "2026-12-04T22:17:38.674Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -234,18 +234,6 @@
         },
         {
           "rank": 20,
-          "name": "Swerve City",
-          "artists": [
-            "Deftones"
-          ],
-          "album": "Koi No Yokan",
-          "image": "https://i.scdn.co/image/ab67616d0000b27373652b7a0dc388dd1d044b69",
-          "uri": "spotify:track:2OUR8g12h5qsGDs1v5lqvp",
-          "url": "https://open.spotify.com/track/2OUR8g12h5qsGDs1v5lqvp",
-          "duration_ms": 164986
-        },
-        {
-          "rank": 21,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -257,7 +245,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Velvet Ring - 2023 Remaster",
           "artists": [
             "Big Thief"
@@ -269,7 +257,7 @@
           "duration_ms": 155938
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Xerces",
           "artists": [
             "Deftones"
@@ -281,7 +269,7 @@
           "duration_ms": 221866
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Medicine Bottle",
           "artists": [
             "Red House Painters"
@@ -293,7 +281,7 @@
           "duration_ms": 589440
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Two-Way Mirror",
           "artists": [
             "Loathe"
@@ -305,7 +293,7 @@
           "duration_ms": 300186
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Here With Me",
           "artists": [
             "d4vd"
@@ -315,6 +303,18 @@
           "uri": "spotify:track:0dS2u2UFd88TIzDDaZDLvS",
           "url": "https://open.spotify.com/track/0dS2u2UFd88TIzDDaZDLvS",
           "duration_ms": 242484
+        },
+        {
+          "rank": 26,
+          "name": "Ultraviolence",
+          "artists": [
+            "Lana Del Rey"
+          ],
+          "album": "Ultraviolence (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2731624590458126fc8b8c64c2f",
+          "uri": "spotify:track:1y3r6RXiJZNBV1EI0NggpS",
+          "url": "https://open.spotify.com/track/1y3r6RXiJZNBV1EI0NggpS",
+          "duration_ms": 251480
         },
         {
           "rank": 27,
@@ -681,19 +681,19 @@
         },
         {
           "rank": 10,
-          "name": "Beach House",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb3e38a46a56a423d8f741c09",
-          "genres": [],
-          "uri": "spotify:artist:56ZTgzPBDge0OvCGgMO3OY",
-          "url": "https://open.spotify.com/artist/56ZTgzPBDge0OvCGgMO3OY"
-        },
-        {
-          "rank": 11,
           "name": "The Marías",
           "image": "https://i.scdn.co/image/ab6761610000e5ebaf586afa2b397f1288683a76",
           "genres": [],
           "uri": "spotify:artist:2sSGPbdZJkaSE2AbcGOACx",
           "url": "https://open.spotify.com/artist/2sSGPbdZJkaSE2AbcGOACx"
+        },
+        {
+          "rank": 11,
+          "name": "Beach House",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb3e38a46a56a423d8f741c09",
+          "genres": [],
+          "uri": "spotify:artist:56ZTgzPBDge0OvCGgMO3OY",
+          "url": "https://open.spotify.com/artist/56ZTgzPBDge0OvCGgMO3OY"
         },
         {
           "rank": 12,
