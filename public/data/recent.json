@@ -1,270 +1,6 @@
 {
-  "updated_at": "2026-12-02T01:01:47.675Z",
+  "updated_at": "2026-12-04T14:15:00.309Z",
   "plays": [
-    {
-      "played_at": "2026-08-22T22:33:46.274Z",
-      "name": "Do I Wanna Know?",
-      "artists": [
-        "Arctic Monkeys"
-      ],
-      "album": "AM",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734ae1c4c5c45aabe565499163",
-      "uri": "spotify:track:5FVd6KXrgO9B3JPmC8OPst",
-      "duration_ms": 272394
-    },
-    {
-      "played_at": "2026-08-22T22:39:13.457Z",
-      "name": "day by day",
-      "artists": [
-        "gothcandy"
-      ],
-      "album": "goth girl summer",
-      "image": "https://i.scdn.co/image/ab67616d0000b273deecda0e6765be441cce7ef7",
-      "uri": "spotify:track:0TJYBZ2b9C3CYEX4hZ0fch",
-      "duration_ms": 200454
-    },
-    {
-      "played_at": "2026-08-22T22:43:25.590Z",
-      "name": "WANT IT CRAVE IT",
-      "artists": [
-        "gothcandy"
-      ],
-      "album": "WANT IT CRAVE IT",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b4e28326e51abb259fd24b60",
-      "uri": "spotify:track:3g8ENWXJH4jB3C1dDT0Wt7",
-      "duration_ms": 131419
-    },
-    {
-      "played_at": "2026-08-22T22:48:35.876Z",
-      "name": "crawl",
-      "artists": [
-        "cloudyfield"
-      ],
-      "album": "crawl",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d117fb1f18402fe241d5531a",
-      "uri": "spotify:track:1vz5nsrQThI3GLd0gN3pWB",
-      "duration_ms": 200526
-    },
-    {
-      "played_at": "2026-08-23T07:08:10.633Z",
-      "name": "day by day",
-      "artists": [
-        "gothcandy"
-      ],
-      "album": "goth girl summer",
-      "image": "https://i.scdn.co/image/ab67616d0000b273deecda0e6765be441cce7ef7",
-      "uri": "spotify:track:0TJYBZ2b9C3CYEX4hZ0fch",
-      "duration_ms": 200454
-    },
-    {
-      "played_at": "2026-08-24T05:36:39.457Z",
-      "name": "maybe i'd be better off alone",
-      "artists": [
-        "gothcandy"
-      ],
-      "album": "maybe i'd be better off alone",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735633f554b94da6dc4150411e",
-      "uri": "spotify:track:3ZRd4YfV0ZGji3lMPi484K",
-      "duration_ms": 141696
-    },
-    {
-      "played_at": "2026-08-24T05:42:05.336Z",
-      "name": "Cherry Waves",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Saturday Night Wrist",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c869fa3b4e0ce4dd9818a40e",
-      "uri": "spotify:track:70L6nHORQsblY813yNqUR3",
-      "duration_ms": 317706
-    },
-    {
-      "played_at": "2026-08-24T05:45:20.421Z",
-      "name": "Tonight (demo)",
-      "artists": [
-        "Amira Elfeky"
-      ],
-      "album": "Tonight (demo)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f75c601cdd5658053a7b0ba5",
-      "uri": "spotify:track:6p5duPGjAdVYLq2kOGXYUD",
-      "duration_ms": 194666
-    },
-    {
-      "played_at": "2026-08-24T05:48:10.869Z",
-      "name": "in your head",
-      "artists": [
-        "cloudyfield"
-      ],
-      "album": "in your head",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a51d9c1f181661c0a99d370f",
-      "uri": "spotify:track:0GrAc2fGqrvY7xMsAPdTKC",
-      "duration_ms": 170000
-    },
-    {
-      "played_at": "2026-08-24T05:52:46.826Z",
-      "name": "Warm Safe Place",
-      "artists": [
-        "Staind"
-      ],
-      "album": "Break the Cycle",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738d148a015881b0f52cb9f99b",
-      "uri": "spotify:track:7hLNrNAh3TsLW31yJ81bPk",
-      "duration_ms": 275560
-    },
-    {
-      "played_at": "2026-08-24T05:55:39.034Z",
-      "name": "Ever (Foreign Flag)",
-      "artists": [
-        "Team Sleep"
-      ],
-      "album": "Team Sleep (U.S. Release)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734b2a07c3a9b8230f687ca5ba",
-      "uri": "spotify:track:6lj90SlDI7l1xDLVuxEFDH",
-      "duration_ms": 171800
-    },
-    {
-      "played_at": "2026-08-24T06:00:01.359Z",
-      "name": "D>E>A>T>H>M>E>T>A>L",
-      "artists": [
-        "Panchiko"
-      ],
-      "album": "D>E>A>T>H>M>E>T>A>L",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e045aa197ada995407bf92fc",
-      "uri": "spotify:track:4sIFi8LpJWPvI5xviWFyA6",
-      "duration_ms": 261849
-    },
-    {
-      "played_at": "2026-08-24T06:05:01.047Z",
-      "name": "Entombed",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Koi No Yokan",
-      "image": "https://i.scdn.co/image/ab67616d0000b27373652b7a0dc388dd1d044b69",
-      "uri": "spotify:track:4bLCPfBLKlqiONo6TALTh5",
-      "duration_ms": 299240
-    },
-    {
-      "played_at": "2026-08-24T06:08:50.404Z",
-      "name": "Comatose",
-      "artists": [
-        "quannnic"
-      ],
-      "album": "Stepdream",
-      "image": "https://i.scdn.co/image/ab67616d0000b27310de399e9c02ae7a4a61f9e9",
-      "uri": "spotify:track:0u0SIh7y7UopLQMFUvEhvp",
-      "duration_ms": 228916
-    },
-    {
-      "played_at": "2026-08-24T06:11:22.978Z",
-      "name": "FUZZY",
-      "artists": [
-        "ivri"
-      ],
-      "album": "the theory of you",
-      "image": "https://i.scdn.co/image/ab67616d0000b273585518a52e54e0d76c14bcc4",
-      "uri": "spotify:track:2a8RjPFy8mJWuAC8ptjsXh",
-      "duration_ms": 152131
-    },
-    {
-      "played_at": "2026-08-24T06:14:30.800Z",
-      "name": "Collar of Truth",
-      "artists": [
-        "VIOLENT VIRA"
-      ],
-      "album": "Till' Death Was Never Enough",
-      "image": "https://i.scdn.co/image/ab67616d0000b27371dcb0a7eb3e79a78c581565",
-      "uri": "spotify:track:3jevUj1aIMpUN8yUULSja9",
-      "duration_ms": 187411
-    },
-    {
-      "played_at": "2026-08-24T06:19:47.117Z",
-      "name": "A Sad Cartoon",
-      "artists": [
-        "Loathe"
-      ],
-      "album": "I Let It in and It Took Everything",
-      "image": "https://i.scdn.co/image/ab67616d0000b273101232ffd5af0e3c37e2c528",
-      "uri": "spotify:track:2fyDWKsx5904KnZMGllmAv",
-      "duration_ms": 315880
-    },
-    {
-      "played_at": "2026-08-24T07:40:13.149Z",
-      "name": "into place",
-      "artists": [
-        "Midrift"
-      ],
-      "album": "into place",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736d3196151ca43797d0577afd",
-      "uri": "spotify:track:5I51WDo5Lf0DOysE5UVRuD",
-      "duration_ms": 162679
-    },
-    {
-      "played_at": "2026-08-24T08:07:50.153Z",
-      "name": "Please Please Please Let Me Get What I Want - 2005 Remaster",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Covers",
-      "image": "https://i.scdn.co/image/ab67616d0000b27358df6181041c38412db1b253",
-      "uri": "spotify:track:4HpIh5wWfkq5sSuCLLSwYR",
-      "duration_ms": 124173
-    },
-    {
-      "played_at": "2026-08-24T14:00:06.510Z",
-      "name": "Please Please Please Let Me Get What I Want - 2005 Remaster",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Covers",
-      "image": "https://i.scdn.co/image/ab67616d0000b27358df6181041c38412db1b253",
-      "uri": "spotify:track:4HpIh5wWfkq5sSuCLLSwYR",
-      "duration_ms": 124173
-    },
-    {
-      "played_at": "2026-08-24T14:03:48.788Z",
-      "name": "Xerces",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Saturday Night Wrist",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c869fa3b4e0ce4dd9818a40e",
-      "uri": "spotify:track:5hxcxipGOjgTzrPOkfsyyS",
-      "duration_ms": 221800
-    },
-    {
-      "played_at": "2026-08-24T14:07:38.754Z",
-      "name": "Blood on the Sheets",
-      "artists": [
-        "VIOLENT VIRA"
-      ],
-      "album": "Blood on the Sheets",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738d4a55fb6473e1337d06e601",
-      "uri": "spotify:track:0CRavjrcZpkhHA51p9bHuu",
-      "duration_ms": 229500
-    },
-    {
-      "played_at": "2026-08-24T14:12:04.121Z",
-      "name": "Option",
-      "artists": [
-        "✝✝✝ (Crosses)"
-      ],
-      "album": "††† (Crosses)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733eeef35bcdc747ca4506a473",
-      "uri": "spotify:track:3rbs4YknbRTpNGI68IHb6C",
-      "duration_ms": 264620
-    },
-    {
-      "played_at": "2026-08-24T14:14:19.086Z",
-      "name": "Machina",
-      "artists": [
-        "Midrift"
-      ],
-      "album": "Midrift",
-      "image": "https://i.scdn.co/image/ab67616d0000b273dd540e846f264e69d68acb80",
-      "uri": "spotify:track:7I2gQrpRqyBCMQ3LQOh4vO",
-      "duration_ms": 134452
-    },
     {
       "played_at": "2026-08-24T14:20:27.155Z",
       "name": "Phantom Bride",
@@ -22226,6 +21962,271 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2738f147e0af424cd7c6f91e9f2",
       "uri": "spotify:track:3tYxhPqkioZEV5el3DJxLQ",
       "duration_ms": 249514
+    },
+    {
+      "played_at": "2026-12-02T02:38:40.559Z",
+      "name": "Headless",
+      "artists": [
+        "Deftones"
+      ],
+      "album": "Ohms",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e142a930bfba61f6a3592b29",
+      "uri": "spotify:track:2yoIMKtEtb7iEAmyLdmS02",
+      "duration_ms": 299382
+    },
+    {
+      "played_at": "2026-12-02T02:41:57.459Z",
+      "name": "my mind is a mountain",
+      "artists": [
+        "Deftones"
+      ],
+      "album": "private music",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a81aba1785543095f3c56913",
+      "uri": "spotify:track:0DMU0QiSypeYxL6BYdxjcy",
+      "duration_ms": 170941
+    },
+    {
+      "played_at": "2026-12-02T02:44:49.763Z",
+      "name": "Ever (Foreign Flag)",
+      "artists": [
+        "Team Sleep"
+      ],
+      "album": "Team Sleep (U.S. Release)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734b2a07c3a9b8230f687ca5ba",
+      "uri": "spotify:track:6lj90SlDI7l1xDLVuxEFDH",
+      "duration_ms": 171800
+    },
+    {
+      "played_at": "2026-12-02T02:49:32.359Z",
+      "name": "Is It Really You?",
+      "artists": [
+        "Loathe",
+        "Teenage Wrist"
+      ],
+      "album": "Is It Really You?",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb6d92e00799808182567e2b",
+      "uri": "spotify:track:4ndmsvcCgLZH2hZwVw8cuJ",
+      "duration_ms": 282053
+    },
+    {
+      "played_at": "2026-12-02T02:53:58.960Z",
+      "name": "Thholyghst",
+      "artists": [
+        "✝✝✝ (Crosses)"
+      ],
+      "album": "††† (Crosses)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733eeef35bcdc747ca4506a473",
+      "uri": "spotify:track:311g9BVeIrYYBzJOFhwA0j",
+      "duration_ms": 266080
+    },
+    {
+      "played_at": "2026-12-02T02:57:36.053Z",
+      "name": "Room",
+      "artists": [
+        "Superheaven"
+      ],
+      "album": "Ours Is Chrome",
+      "image": "https://i.scdn.co/image/ab67616d0000b27368f853b06423843e34c72422",
+      "uri": "spotify:track:0B41ml5CjuFuCzx3CCWbRk",
+      "duration_ms": 216633
+    },
+    {
+      "played_at": "2026-12-02T03:00:51.239Z",
+      "name": "Tonight (demo)",
+      "artists": [
+        "Amira Elfeky"
+      ],
+      "album": "Tonight (demo)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f75c601cdd5658053a7b0ba5",
+      "uri": "spotify:track:6p5duPGjAdVYLq2kOGXYUD",
+      "duration_ms": 194666
+    },
+    {
+      "played_at": "2026-12-02T03:04:41.495Z",
+      "name": "don't you feel strange?",
+      "artists": [
+        "Misfire SD"
+      ],
+      "album": "don't you feel strange?",
+      "image": "https://i.scdn.co/image/ab67616d0000b273cb7659026901b77c242ec364",
+      "uri": "spotify:track:0wNj9qFOj6NWMgd0zp3b5o",
+      "duration_ms": 229829
+    },
+    {
+      "played_at": "2026-12-02T03:09:59.343Z",
+      "name": "Genesis",
+      "artists": [
+        "Deftones"
+      ],
+      "album": "Ohms",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e142a930bfba61f6a3592b29",
+      "uri": "spotify:track:6FfMQVzOC46ZL5byOQfUhT",
+      "duration_ms": 317281
+    },
+    {
+      "played_at": "2026-12-02T03:14:14.423Z",
+      "name": "Closer",
+      "artists": [
+        "Sundazer"
+      ],
+      "album": "Closer",
+      "image": "https://i.scdn.co/image/ab67616d0000b273739d356d5b78969e65658d53",
+      "uri": "spotify:track:4qb73E397r4f0DEKpRN8xo",
+      "duration_ms": 254571
+    },
+    {
+      "played_at": "2026-12-02T03:21:00.720Z",
+      "name": "Closer",
+      "artists": [
+        "Sundazer"
+      ],
+      "album": "Closer",
+      "image": "https://i.scdn.co/image/ab67616d0000b273739d356d5b78969e65658d53",
+      "uri": "spotify:track:4qb73E397r4f0DEKpRN8xo",
+      "duration_ms": 254571
+    },
+    {
+      "played_at": "2026-12-02T03:24:27.914Z",
+      "name": "Cover Me",
+      "artists": [
+        "Clarion"
+      ],
+      "album": "Blue Fairy",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ab4c610fe08a905cb534ed15",
+      "uri": "spotify:track:3MWjEpbMsX9XQVCOEy5qMZ",
+      "duration_ms": 206706
+    },
+    {
+      "played_at": "2026-12-02T03:28:16.565Z",
+      "name": "Guide light",
+      "artists": [
+        "Wisp"
+      ],
+      "album": "If Not Winter",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c8b32380575d518f0639a123",
+      "uri": "spotify:track:4zULX2Zfq7ucz8cHlg6AhQ",
+      "duration_ms": 228146
+    },
+    {
+      "played_at": "2026-12-02T16:03:54.713Z",
+      "name": "I Don't Wanna Be Me",
+      "artists": [
+        "Type O Negative"
+      ],
+      "album": "Life Is Killing Me",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d736b2c5f252f84ad45d5be6",
+      "uri": "spotify:track:4eGHEHqoDMMejzPhRFTc7p",
+      "duration_ms": 308826
+    },
+    {
+      "played_at": "2026-12-02T22:49:49.045Z",
+      "name": "I Don't Wanna Be Me",
+      "artists": [
+        "Type O Negative"
+      ],
+      "album": "Life Is Killing Me",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d736b2c5f252f84ad45d5be6",
+      "uri": "spotify:track:4eGHEHqoDMMejzPhRFTc7p",
+      "duration_ms": 308826
+    },
+    {
+      "played_at": "2026-12-03T08:43:48.177Z",
+      "name": "права",
+      "artists": [
+        "ooes"
+      ],
+      "album": "мои (твои) тёмные желания",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730574bfe67b1f9a95c12e761a",
+      "uri": "spotify:track:2nJJ7rzqS3KMXWitXbk964",
+      "duration_ms": 146285
+    },
+    {
+      "played_at": "2026-12-03T22:09:20.042Z",
+      "name": "Covet",
+      "artists": [
+        "Basement"
+      ],
+      "album": "Colourmeinkindness",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb5759dc6a1d9eb96dadde10",
+      "uri": "spotify:track:1AMADyXgIWayh5vXLZo2qF",
+      "duration_ms": 227340
+    },
+    {
+      "played_at": "2026-12-04T00:03:40.854Z",
+      "name": "Covet",
+      "artists": [
+        "Basement"
+      ],
+      "album": "Colourmeinkindness",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb5759dc6a1d9eb96dadde10",
+      "uri": "spotify:track:1AMADyXgIWayh5vXLZo2qF",
+      "duration_ms": 227340
+    },
+    {
+      "played_at": "2026-12-04T00:06:45.657Z",
+      "name": "The Man Who Sold The World - Live",
+      "artists": [
+        "Nirvana"
+      ],
+      "album": "MTV Unplugged In New York",
+      "image": "https://i.scdn.co/image/ab67616d0000b27336c5417732e53e23cb219246",
+      "uri": "spotify:track:15VRO9CQwMpbqUYA7e6Hwg",
+      "duration_ms": 261093
+    },
+    {
+      "played_at": "2026-12-04T00:59:06.081Z",
+      "name": "Good Looking",
+      "artists": [
+        "Suki Waterhouse"
+      ],
+      "album": "Good Looking",
+      "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+      "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
+      "duration_ms": 214800
+    },
+    {
+      "played_at": "2026-12-04T01:04:02.181Z",
+      "name": "Fade Into You",
+      "artists": [
+        "Mazzy Star"
+      ],
+      "album": "So Tonight That I Might See",
+      "image": "https://i.scdn.co/image/ab67616d0000b27389a392107ebd79818022b3ea",
+      "uri": "spotify:track:1LzNfuep1bnAUR9skqdHCK",
+      "duration_ms": 295600
+    },
+    {
+      "played_at": "2026-12-04T04:30:35.701Z",
+      "name": "Dreams - Remastered 2026",
+      "artists": [
+        "The Cranberries"
+      ],
+      "album": "Everybody Else Is Doing It, So Why Can't We? (Remastered 2026)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273753dbf92830094154a21b193",
+      "uri": "spotify:track:458JkK5eJhh4C4s6nTuz7g",
+      "duration_ms": 273706
+    },
+    {
+      "played_at": "2026-12-04T07:48:42.341Z",
+      "name": "Space Song",
+      "artists": [
+        "Beach House"
+      ],
+      "album": "Depression Cherry",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739b7190e673e46271b2754aab",
+      "uri": "spotify:track:7H0ya83CMmgFcOhw0UB6ow",
+      "duration_ms": 320466
+    },
+    {
+      "played_at": "2026-12-04T07:57:52.733Z",
+      "name": "Motion Picture Soundtrack",
+      "artists": [
+        "Cigarettes After Sex"
+      ],
+      "album": "Motion Picture Soundtrack",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1193bd23ab3d5ba57385466",
+      "uri": "spotify:track:4sjTEUQidmfdKzJ5YclilU",
+      "duration_ms": 299613
     }
   ]
 }
