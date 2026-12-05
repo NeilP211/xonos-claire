@@ -1,22 +1,10 @@
 {
-  "generated_at": "2026-12-04T22:17:38.674Z",
+  "generated_at": "2026-12-05T05:48:54.907Z",
   "ranges": {
     "short_term": {
       "tracks": [
         {
           "rank": 1,
-          "name": "Dawn of the Sun",
-          "artists": [
-            "softsurf"
-          ],
-          "album": "Into the Dream",
-          "image": "https://i.scdn.co/image/ab67616d0000b273ad9723af7930c8ce617b5b75",
-          "uri": "spotify:track:5aF5DeX3VGCp3qFZ8hXtp5",
-          "url": "https://open.spotify.com/track/5aF5DeX3VGCp3qFZ8hXtp5",
-          "duration_ms": 244133
-        },
-        {
-          "rank": 2,
           "name": "Covet",
           "artists": [
             "Basement"
@@ -26,6 +14,18 @@
           "uri": "spotify:track:1AMADyXgIWayh5vXLZo2qF",
           "url": "https://open.spotify.com/track/1AMADyXgIWayh5vXLZo2qF",
           "duration_ms": 227340
+        },
+        {
+          "rank": 2,
+          "name": "Lovers Rock",
+          "artists": [
+            "TV Girl"
+          ],
+          "album": "French Exit",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e1bc1af856b42dd7fdba9f84",
+          "uri": "spotify:track:6dBUzqjtbnIa1TwYbyw5CM",
+          "url": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM",
+          "duration_ms": 213920
         },
         {
           "rank": 3,
@@ -41,18 +41,6 @@
         },
         {
           "rank": 4,
-          "name": "Lovers Rock",
-          "artists": [
-            "TV Girl"
-          ],
-          "album": "French Exit",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e1bc1af856b42dd7fdba9f84",
-          "uri": "spotify:track:6dBUzqjtbnIa1TwYbyw5CM",
-          "url": "https://open.spotify.com/track/6dBUzqjtbnIa1TwYbyw5CM",
-          "duration_ms": 213920
-        },
-        {
-          "rank": 5,
           "name": "Good Looking",
           "artists": [
             "Suki Waterhouse"
@@ -62,6 +50,18 @@
           "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
           "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
           "duration_ms": 214800
+        },
+        {
+          "rank": 5,
+          "name": "Dawn of the Sun",
+          "artists": [
+            "softsurf"
+          ],
+          "album": "Into the Dream",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad9723af7930c8ce617b5b75",
+          "uri": "spotify:track:5aF5DeX3VGCp3qFZ8hXtp5",
+          "url": "https://open.spotify.com/track/5aF5DeX3VGCp3qFZ8hXtp5",
+          "duration_ms": 244133
         },
         {
           "rank": 6,
@@ -174,6 +174,18 @@
         },
         {
           "rank": 15,
+          "name": "Undone - The Sweater Song - 2024 Remaster",
+          "artists": [
+            "Weezer"
+          ],
+          "album": "Weezer (2024 Remaster)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ee5c55beac5b92391f4e74dd",
+          "uri": "spotify:track:5oDoMU7fbfyxrzlpASFgcz",
+          "url": "https://open.spotify.com/track/5oDoMU7fbfyxrzlpASFgcz",
+          "duration_ms": 304930
+        },
+        {
+          "rank": 16,
           "name": "Fade Into You",
           "artists": [
             "Mazzy Star"
@@ -185,7 +197,7 @@
           "duration_ms": 295600
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Do I Wanna Know?",
           "artists": [
             "Arctic Monkeys"
@@ -197,7 +209,7 @@
           "duration_ms": 272394
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "The Perfect Girl",
           "artists": [
             "Mareux"
@@ -209,7 +221,7 @@
           "duration_ms": 194423
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "hold me in your arms",
           "artists": [
             "Blood Nose"
@@ -221,7 +233,7 @@
           "duration_ms": 80097
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Radio Friendly Unit Shifter",
           "artists": [
             "Nirvana"
@@ -233,7 +245,7 @@
           "duration_ms": 291546
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Born To Die",
           "artists": [
             "Lana Del Rey"
@@ -245,7 +257,7 @@
           "duration_ms": 286253
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Velvet Ring - 2023 Remaster",
           "artists": [
             "Big Thief"
@@ -257,7 +269,7 @@
           "duration_ms": 155938
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Xerces",
           "artists": [
             "Deftones"
@@ -269,7 +281,7 @@
           "duration_ms": 221866
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Medicine Bottle",
           "artists": [
             "Red House Painters"
@@ -281,7 +293,7 @@
           "duration_ms": 589440
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Two-Way Mirror",
           "artists": [
             "Loathe"
@@ -293,7 +305,7 @@
           "duration_ms": 300186
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Here With Me",
           "artists": [
             "d4vd"
@@ -305,7 +317,7 @@
           "duration_ms": 242484
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Ultraviolence",
           "artists": [
             "Lana Del Rey"
@@ -317,7 +329,7 @@
           "duration_ms": 251480
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "stupid song",
           "artists": [
             "Olivia Rodrigo"
@@ -329,7 +341,19 @@
           "duration_ms": 209680
         },
         {
-          "rank": 28,
+          "rank": 29,
+          "name": "the way things go",
+          "artists": [
+            "beabadoobee"
+          ],
+          "album": "the way things go",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739c835164f2d56dae7ee8a402",
+          "uri": "spotify:track:5sA3i6SGkILMiZW6Fhx4wv",
+          "url": "https://open.spotify.com/track/5sA3i6SGkILMiZW6Fhx4wv",
+          "duration_ms": 187800
+        },
+        {
+          "rank": 30,
           "name": "Flash",
           "artists": [
             "Cigarettes After Sex"
@@ -341,7 +365,7 @@
           "duration_ms": 274106
         },
         {
-          "rank": 29,
+          "rank": 31,
           "name": "Space Song",
           "artists": [
             "Beach House"
@@ -353,7 +377,7 @@
           "duration_ms": 320466
         },
         {
-          "rank": 30,
+          "rank": 32,
           "name": "In Motion",
           "artists": [
             "beabadoobee"
@@ -365,7 +389,7 @@
           "duration_ms": 187992
         },
         {
-          "rank": 31,
+          "rank": 33,
           "name": "Take A Bite",
           "artists": [
             "beabadoobee"
@@ -377,7 +401,7 @@
           "duration_ms": 158866
         },
         {
-          "rank": 32,
+          "rank": 34,
           "name": "Back to School (Mini Maggit)",
           "artists": [
             "Deftones"
@@ -389,7 +413,7 @@
           "duration_ms": 237426
         },
         {
-          "rank": 33,
+          "rank": 35,
           "name": "Highschool Lover",
           "artists": [
             "Air"
@@ -401,7 +425,7 @@
           "duration_ms": 160173
         },
         {
-          "rank": 34,
+          "rank": 36,
           "name": "insurance",
           "artists": [
             "Rehash"
@@ -413,7 +437,7 @@
           "duration_ms": 216234
         },
         {
-          "rank": 35,
+          "rank": 37,
           "name": "Perfume & Cigarettes",
           "artists": [
             "Wisborg"
@@ -425,7 +449,7 @@
           "duration_ms": 262000
         },
         {
-          "rank": 36,
+          "rank": 38,
           "name": "Headless",
           "artists": [
             "Deftones"
@@ -437,7 +461,7 @@
           "duration_ms": 299382
         },
         {
-          "rank": 37,
+          "rank": 39,
           "name": "NE CMOTPN",
           "artists": [
             "STAKILLAZ",
@@ -450,7 +474,7 @@
           "duration_ms": 89037
         },
         {
-          "rank": 38,
+          "rank": 40,
           "name": "Serve The Servants",
           "artists": [
             "Nirvana"
@@ -462,7 +486,7 @@
           "duration_ms": 217173
         },
         {
-          "rank": 39,
+          "rank": 41,
           "name": "Letting Go",
           "artists": [
             "Rehash"
@@ -474,19 +498,7 @@
           "duration_ms": 191360
         },
         {
-          "rank": 40,
-          "name": "the way things go",
-          "artists": [
-            "beabadoobee"
-          ],
-          "album": "the way things go",
-          "image": "https://i.scdn.co/image/ab67616d0000b2739c835164f2d56dae7ee8a402",
-          "uri": "spotify:track:5sA3i6SGkILMiZW6Fhx4wv",
-          "url": "https://open.spotify.com/track/5sA3i6SGkILMiZW6Fhx4wv",
-          "duration_ms": 187800
-        },
-        {
-          "rank": 41,
+          "rank": 42,
           "name": "I Love You",
           "artists": [
             "Fontaines D.C."
@@ -498,7 +510,7 @@
           "duration_ms": 305800
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "No Surprises",
           "artists": [
             "Radiohead"
@@ -510,7 +522,7 @@
           "duration_ms": 229120
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "bacardi",
           "artists": [
             "phreshboyswag"
@@ -522,7 +534,7 @@
           "duration_ms": 112198
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Swan Song",
           "artists": [
             "Lana Del Rey"
@@ -534,7 +546,7 @@
           "duration_ms": 323475
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Safe In Your Skin",
           "artists": [
             "Title Fight"
@@ -546,7 +558,7 @@
           "duration_ms": 154800
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Dance For Me Wallis",
           "artists": [
             "Abel Korzeniowski"
@@ -558,7 +570,7 @@
           "duration_ms": 188346
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Salvatore",
           "artists": [
             "Lana Del Rey"
@@ -570,7 +582,7 @@
           "duration_ms": 281093
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Bohemian Rhapsody",
           "artists": [
             "Queen"
@@ -582,7 +594,7 @@
           "duration_ms": 354321
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Let Down",
           "artists": [
             "Radiohead"
@@ -592,18 +604,6 @@
           "uri": "spotify:track:2fuYa3Lx06QQJAm0MjztKr",
           "url": "https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr",
           "duration_ms": 299560
-        },
-        {
-          "rank": 50,
-          "name": "Отключаю телефон",
-          "artists": [
-            "INSTASAMKA"
-          ],
-          "album": "Отключаю телефон",
-          "image": "https://i.scdn.co/image/ab67616d0000b2730e63e714756870ea87122462",
-          "uri": "spotify:track:321HUufXFRCTODpbWURmY3",
-          "url": "https://open.spotify.com/track/321HUufXFRCTODpbWURmY3",
-          "duration_ms": 153142
         }
       ],
       "artists": [
@@ -705,19 +705,19 @@
         },
         {
           "rank": 13,
-          "name": "Panchiko",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebcf8dba8e52a9db482ec83205",
-          "genres": [],
-          "uri": "spotify:artist:4KEHIUSoWCcqrk8AddTE1O",
-          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
-        },
-        {
-          "rank": 14,
           "name": "bôa",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd699423e4d35ff7a7fb66b7d",
           "genres": [],
           "uri": "spotify:artist:5jTtGLk1mGFMY5lQOvJYUj",
           "url": "https://open.spotify.com/artist/5jTtGLk1mGFMY5lQOvJYUj"
+        },
+        {
+          "rank": 14,
+          "name": "Panchiko",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebcf8dba8e52a9db482ec83205",
+          "genres": [],
+          "uri": "spotify:artist:4KEHIUSoWCcqrk8AddTE1O",
+          "url": "https://open.spotify.com/artist/4KEHIUSoWCcqrk8AddTE1O"
         },
         {
           "rank": 15,
